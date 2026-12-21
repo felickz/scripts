@@ -8,4 +8,4 @@
 | [NuGet](NuGet/) | Feed authentication and package vulnerabilities |
 | [Security](Security/) | CERT C rule export |
 
-The root `Count-SecretScanningPatterns.ps1` forwards to [the GitHub script](GitHub/Count-SecretScanningPatterns.ps1) for compatibility with the scheduled workflows. For other scripts, update existing paths to include their folder.
+On Windows, use [Install-GhAw.ps1](GitHub/Install-GhAw.ps1) with PowerShell 7 to install the GitHub Agentic Workflows extension from a public release. The installer checks the release SHA-256 checksum before installing and leaves GitHub authentication unchanged.
