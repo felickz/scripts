@@ -236,7 +236,7 @@ try {
     }
 
     # Convert to JSON and save to file
-    $outputPath = Join-Path -Path $PSScriptRoot -ChildPath "..\certc_rules.json"
+    $outputPath = Join-Path -Path $PSScriptRoot -ChildPath "..\..\certc_rules.json"
     $allRules | ConvertTo-Json -Depth 4 | Out-File -FilePath $outputPath -Encoding UTF8
 
     Write-Host "Successfully exported $($allRules.Count) rules to $outputPath"

@@ -30,7 +30,7 @@
     gh auth login --scopes read:enterprise
     .\Get-GHSecretScanningHistoryProgress.ps1 -Enterprise felickz-inc
 
-     .\pwsh\Get-GHSecretScanningHistoryProgress.ps1 -Enterprise "felickz-inc"
+     .\pwsh\GitHub\Get-GHSecretScanningHistoryProgress.ps1 -Enterprise "felickz-inc"
             Fetching orgs for enterprise 'felickz-inc'...
             Found 4 org(s)
             Fetching repos for org 'DunderMifflinPaperCompany'...
